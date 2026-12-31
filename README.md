@@ -1,0 +1,1 @@
+# foolishi09-afk.github.io
